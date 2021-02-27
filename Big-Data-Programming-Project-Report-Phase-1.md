@@ -49,17 +49,24 @@ There is no definite answer to this question. The primary cause of this virus ha
 ## CONTRIBUTION OF WORK:
 
 _Affan Asad Charolia_ - Project Report and dataset research.
+
 _Ali Alyami_ - Motivation, objectives part. Editing report and dataset research.
+
 _Vyoma Desai_ - Significance, features part, chapter life. Editing report and dataset research.
 
 
 
 ## REFERENCES:
 https://link.springer.com/content/pdf/10.1007/s10489-020-02029-z.pdf
+
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7147210/
+
 https://www.cdc.gov/coronavirus/2019-ncov/downloads/declaration-form.pdf
+
 https://www.charities.org/news/critical-ways-america%E2%80%99s-charities%E2%80%99-nonprofit-members-are-helping-communities-respond-covid-19?gclid=CjwKCAiA1eKBBhBZEiwAX3gql6MxWkJz1zL78gqid5vhSBshMeGYQ4Ulk-V6qQqsM00qMzCz88uaHBoCy-4QAvD_BwE
+
 https://www.worldometers.info/coronavirus/
+
 https://blog.twitter.com/en_us/topics/company/2020/covid-19.html
 
 
