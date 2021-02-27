@@ -26,33 +26,33 @@ We collected tweets on the topic “Covid-19” and will be pre-processing the d
 
 
 ## CHAPTER 1(LIFE):
-`WHO :`
+**`WHO :`**
 Covid 19 pandemic has affected everyone around the world in one or the other way.
 Cities, with their dense international setups were particularly affected which includes markets, business, travel, tourism. These were the common entry points for the virus.
 Rural areas and regions with high numbers of elderly people were affected as well.
 The pandemic has deeply impacted jobs and businesses. In the developing world, micro-level, small-level and medium-level enterprises are under intense pressure.
  
-`WHAT :`
+**`WHAT :`**
 The pandemic has taken a lot of lives.
 COVID-19 has rapidly affected businesses, world trade, our day to day life and movements.
 Presently the impacts of COVID-19 in daily life are extensive and have put tremendous pressure on the healthcare sector and affected the social lives of the people.
 
-`WHEN :`
+**`WHEN :`**
 The early traces of the virus were found in November 2019 but it spread rapidly across the world and was declared as a pandemic in March 2020 by the World Health Organization and is still going on.
 
-`WHERE :` 
+**`WHERE :`** 
 200+ Countries and Territories around the world have reported a total of 113M+ cases of the coronavirus COVID-19 that originated from Wuhan, China, and a death toll of 2.5M+ (as of this writing)
 
-`WHY :`
+**`WHY :`**
 There is no definite answer to this question. The primary cause of this virus has been linked to the animal “bat” by the mainstream media.
 
 ## CONTRIBUTION OF WORK:
 
-_Affan Asad Charolia_ - Project Report and dataset research.
+**_Affan Asad Charolia_** - Project Report and dataset research.
 
-_Ali Alyami_ - Motivation, objectives part. Editing report and dataset research.
+**_Ali Alyami_** - Motivation, objectives part. Editing report and dataset research.
 
-_Vyoma Desai_ - Significance, features part, chapter life. Editing report and dataset research.
+**_Vyoma Desai_** - Significance, features part, chapter life. Editing report and dataset research.
 
 
 
